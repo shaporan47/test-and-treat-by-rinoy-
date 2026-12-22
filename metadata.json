@@ -1,0 +1,6 @@
+{
+  "name": "Test & Treat by Rinoy",
+  "description": "Test & Treat by Rinoy — luxury gold and white restaurant online delivery shop in Faridganj, Chandpur with Biryani, Burgers, Pizza, Momo, Fuchka, Juice & Lassi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
